@@ -1,0 +1,256 @@
+* {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f8fc;
+            color: #24334f;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar {
+            background: rgba(255, 255, 255, .96);
+            color: #1e315b;
+            border-bottom: 1px solid #e8edf4;
+            box-shadow: 0 4px 18px rgba(24, 47, 86, .04);
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            min-height: 82px;
+            margin: auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            color: #1e315b;
+            font-size: 21px;
+            font-weight: bold;
+            text-decoration: none;
+            letter-spacing: -.5px;
+        }
+
+        nav a {
+            margin-left: 34px;
+            color: #657187;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: color .2s ease;
+        }
+
+        nav a:hover {
+            color: #00a5df;
+        }
+
+
+        .container {
+            max-width: 960px;
+            margin: 42px auto;
+            padding: 0 24px;
+        }
+
+        .panel,
+        .description {
+            padding: 30px;
+            background: #fff;
+            border: 1px solid #e7eef6;
+            border-radius: 20px;
+            box-shadow: 0 16px 40px rgba(30, 49, 91, .06);
+        }
+
+        .panel-heading {
+            margin-bottom: 24px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #edf1f6;
+        }
+
+        h2 {
+            margin: 0;
+            color: #1e315b;
+            font-size: 23px;
+            letter-spacing: -.4px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 18px;
+            color: #43516a;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .choice-group {
+            min-width: 0;
+            margin: 0 0 18px;
+            padding: 14px 16px;
+            border: 1px solid #dce4ee;
+            border-radius: 10px;
+            background: #fbfcfe;
+        }
+
+        .choice-group legend {
+            padding: 0 6px;
+            color: #43516a;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .choice-option {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 8px 0 0;
+            color: #43516a;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .choice-option input {
+            width: auto;
+            flex: 0 0 auto;
+            margin: 2px 0 0;
+            accent-color: #00a5df;
+        }
+
+        .field-help {
+            display: block;
+            margin-top: 6px;
+            color: #657187;
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        .price-preview {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 4px 0 18px;
+            padding: 14px 16px;
+            border: 1px solid #e6f0f7;
+            border-radius: 10px;
+            background: #f2f8fc;
+            color: #43516a;
+            font-size: 14px;
+        }
+
+        .price-preview strong {
+            color: #1e315b;
+            font-size: 18px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            margin-top: 8px;
+            padding: 12px 14px;
+            border: 1px solid #dce4ee;
+            border-radius: 10px;
+            background: #fbfcfe;
+            color: #24334f;
+            font: inherit;
+            transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #42bde8;
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(0, 165, 223, .12);
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .button {
+            padding: 12px 22px;
+            border: 0;
+            border-radius: 999px;
+            background: #1e315b;
+            color: white;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 700;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .button:hover {
+            background: #00a5df;
+            transform: translateY(-1px);
+        }
+
+        .notice {
+            margin-bottom: 12px;
+            padding: 13px 16px;
+            border-radius: 10px;
+            font-size: 14px;
+        }
+
+        .notice-success {
+            background: #e8f7ef;
+            color: #21744a;
+        }
+
+        .notice-error {
+            background: #fff0ef;
+            color: #a12622;
+        }
+
+        .description {
+            margin-top: 20px;
+        }
+
+        .description h2 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .description p {
+            margin: 0;
+            color: #657187;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .nav-inner {
+                align-items: center;
+                flex-direction: column;
+                gap: 14px;
+                padding: 16px 18px;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 13px;
+            }
+
+            .container {
+                margin: 24px auto;
+                padding: 0 16px;
+            }
+
+            .panel,
+            .description {
+                padding: 22px 18px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
