@@ -1,42 +1,27 @@
-# Panduan Kontribusi Laundry Bersih K7
+# CONTRIBUTING
 
-Terima kasih telah membantu pengembangan Laundry Bersih K7.
-Proyek ini menyediakan fitur pemesanan laundry dan laporan transaksi.
+Terima kasih atas minat Anda untuk berkontribusi pada proyek Laundry Bersih K7.
 
-## Melaporkan masalah
+## Cara Berkontribusi
 
-Buka tab Issues di GitHub. Jelaskan halaman yang bermasalah,
-langkah untuk mengulangi masalah, hasil yang muncul, dan hasil
-yang diharapkan. Jangan sertakan kata sandi atau data pelanggan asli.
+1. Buka repository Laundry Bersih K7 di GitHub.
+2. Periksa Issues yang tersedia atau buat Issue baru untuk melaporkan masalah.
+3. Buat branch baru untuk mengerjakan perbaikan.
+4. Lakukan perubahan pada kode atau dokumentasi.
+5. Simpan perubahan menggunakan Commit.
+6. Kirim Pull Request ke branch main.
+7. Jelaskan perubahan yang dilakukan agar dapat diperiksa.
 
-## Menyiapkan proyek
+## Pedoman Kontribusi
 
-1. Fork repository ke akun GitHub Anda.
-2. Clone hasil fork ke folder htdocs di XAMPP.
-3. Jalankan Apache dan layanan database di XAMPP.
-4. Siapkan database sesuai konfigurasi koneksi proyek.
-5. Buka halaman proyek melalui localhost.
+- Gunakan nama branch yang jelas.
+- Pastikan perubahan sesuai dengan tujuan proyek.
+- Hindari mengubah bagian lain yang tidak diperlukan.
+- Periksa kembali kode sebelum mengirim Pull Request.
+- Jelaskan setiap perubahan secara singkat dan jelas.
 
-## Aturan perubahan
+## Pelaporan Masalah
 
-- Gunakan branch terpisah untuk setiap perbaikan.
-- Ikuti gaya penulisan PHP, HTML, dan CSS yang sudah ada.
-- Untuk perubahan pemesanan, uji pengisian dan penyimpanan
-  pesanan menggunakan data contoh.
-- Untuk perubahan laporan, pastikan transaksi contoh tampil
-  dengan benar.
-- Jangan unggah kata sandi, data pelanggan asli, atau gambar
-  pihak ketiga tanpa izin yang sesuai.
+Jika menemukan kesalahan atau memiliki saran pengembangan, silakan buat Issue pada repository Laundry Bersih K7.
 
-## Mengajukan perubahan
-
-1. Commit perubahan dengan pesan yang menjelaskan perbaikannya.
-2. Push branch ke fork Anda.
-3. Buka Pull Request ke repository utama.
-4. Jelaskan perubahan dan hasil pengujian yang dilakukan.
-
-## Lisensi
-
-Kontribusi kode ke proyek ini mengikuti MIT License dalam file
-LICENSE. Jika menggunakan komponen pihak ketiga, periksa lisensinya
-dan cantumkan atribusi yang diwajibkan.
+Terima kasih telah membantu mengembangkan Laundry Bersih K7.
