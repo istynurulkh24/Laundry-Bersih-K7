@@ -9,13 +9,23 @@ Aplikasi Laundry Bersih K7 memiliki fitur utama:
 2. **Laporan Transaksi:** Digunakan untuk melihat informasi dan laporan transaksi laundry.
 
 ## Teknologi yang Digunakan
-- HTML
-- CSS
-- PHP
-- JavaScript
-- MySQL
-- XAMPP
-- phpMyAdmin
+Berikut versi teknologi yang terpasang pada lingkungan pengembangan saat pemeriksaan dilakukan:
+
+| Teknologi | Versi |
+|---|---|
+| XAMPP Control Panel | v3.3.0 |
+| PHP | 8.3.36 |
+| MariaDB | 10.11.16 |
+| phpMyAdmin | 5.2.3 |
+| Apache | 2.4.65 |
+| OpenSSL | 3.5.1 |
+| HTML | HTML5 |
+| CSS | CSS3 |
+| JavaScript | JavaScript sisi klien |
+
+**Catatan:** v3.3.0 merupakan versi XAMPP Control Panel yang terlihat pada komputer pengembang, bukan nomor versi paket distribusi XAMPP secara keseluruhan. Versi PHP diperiksa melalui perintah `php -v`, versi MariaDB melalui query `SELECT VERSION();`, dan versi phpMyAdmin melalui informasi versi pada halaman phpMyAdmin.
+
+Aplikasi menggunakan PHP dengan PDO untuk koneksi database. Nama database yang digunakan adalah `laundry7_db`.
 
 ## Persyaratan Instalasi
 Sebelum menjalankan aplikasi, pastikan perangkat sudah memiliki:
