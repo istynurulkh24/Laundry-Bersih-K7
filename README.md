@@ -1,11 +1,124 @@
-Judul: Perbaiki instalasi dari clone baru
+# Laundry Bersih K7
 
-Perubahan:
-- Menambahkan database.sql dan home.css
-- index.php kini membuka home.php
-- Melengkapi README dan menambahkan CHANGELOG.md
-- Memperbaiki nama CONTRIBUTING.md
+## Deskripsi Proyek
+Laundry Bersih K7 merupakan aplikasi berbasis website yang digunakan untuk membantu proses pengelolaan layanan laundry. Aplikasi ini dibuat untuk mempermudah pencatatan pemesanan laundry dan melihat laporan transaksi.
 
-Pengujian: (tulis hasil uji Anda di XAMPP)
+## Fitur Aplikasi
+Aplikasi Laundry Bersih K7 memiliki fitur utama:
+1. **Pemesanan:** Digunakan untuk memasukkan dan mengelola data pemesanan laundry.
+2. **Laporan Transaksi:** Digunakan untuk melihat informasi dan laporan transaksi laundry.
 
-Closes #1
+## Teknologi yang Digunakan
+- HTML
+- CSS
+- PHP
+- JavaScript
+- MySQL
+- XAMPP
+- phpMyAdmin
+
+## Persyaratan Instalasi
+Sebelum menjalankan aplikasi, pastikan perangkat sudah memiliki:
+1. Sistem operasi Windows.
+2. XAMPP sebagai server lokal.
+3. PHP yang tersedia melalui XAMPP.
+4. MySQL/MariaDB sebagai database.
+5. Browser seperti Google Chrome atau Mozilla Firefox.
+6. Git untuk mengunduh repository (opsional).
+
+## Panduan Instalasi
+
+### 1. Mengunduh Repository
+Unduh proyek Laundry Bersih K7 melalui GitHub:
+
+https://github.com/istynurulkh24/Laundry-Bersih-K7
+
+Klik tombol **Code**, kemudian pilih **Download ZIP**.
+
+Ekstrak file ZIP yang sudah diunduh.
+
+### 2. Memindahkan Folder Proyek
+Pindahkan folder proyek ke direktori:
+
+`C:\xampp\htdocs\`
+
+Pastikan nama folder proyek adalah:
+
+`Laundry Bersih K7`
+
+### 3. Menjalankan XAMPP
+1. Buka aplikasi XAMPP Control Panel.
+2. Klik tombol Start pada Apache.
+3. Klik tombol Start pada MySQL.
+4. Pastikan keduanya berjalan dengan status aktif.
+
+### 4. Membuat Database
+1. Buka browser.
+2. Masukkan alamat `http://localhost/phpmyadmin`.
+3. Pilih menu **New**.
+4. Masukkan nama database sesuai konfigurasi database pada file PHP proyek.
+5. Klik **Create**.
+6. Jika repository menyediakan file database berekstensi `.sql`, pilih database yang dibuat, buka menu **Import**, pilih file tersebut, lalu klik **Import** atau **Go**.
+
+### 5. Mengatur Koneksi Database
+Buka file konfigurasi database pada folder proyek.
+
+Periksa pengaturan koneksi MySQL, kemudian sesuaikan dengan konfigurasi XAMPP yang digunakan.
+
+Contoh konfigurasi lokal:
+
+- Host: `localhost`
+- Username: `root`
+- Password: kosong (jika menggunakan konfigurasi bawaan XAMPP tanpa password)
+- Database: sesuaikan dengan nama database yang dibuat.
+
+Pastikan nama database pada konfigurasi PHP sama dengan nama database di phpMyAdmin.
+
+### 6. Menjalankan Website
+1. Pastikan Apache dan MySQL sudah aktif.
+2. Buka browser.
+3. Masukkan alamat berikut:
+
+`http://localhost/Laundry%20Bersih%20K7/`
+
+4. Website Laundry Bersih K7 akan ditampilkan apabila konfigurasi sudah benar.
+
+## Panduan Penggunaan Aplikasi
+
+### 1. Halaman Beranda
+Halaman beranda merupakan halaman utama website Laundry Bersih K7. Pada halaman ini pengguna dapat melihat informasi awal aplikasi dan navigasi menuju fitur yang tersedia.
+
+### 2. Menu Pemesanan
+Menu pemesanan digunakan untuk melakukan pencatatan pesanan laundry.
+
+Langkah penggunaan:
+1. Buka menu **Pesanan**.
+2. Isi data pemesanan pada formulir yang tersedia.
+3. Periksa kembali data yang dimasukkan.
+4. Simpan data pemesanan.
+5. Pastikan data berhasil tersimpan.
+
+### 3. Menu Laporan
+Menu laporan digunakan untuk melihat laporan transaksi laundry.
+
+Langkah penggunaan:
+1. Buka menu **Laporan**.
+2. Lihat informasi transaksi yang ditampilkan.
+3. Periksa data laporan sesuai transaksi yang telah dicatat.
+
+## Struktur Repository
+Repository ini berisi berkas-berkas program dan dokumentasi pendukung aplikasi Laundry Bersih K7.
+
+- `home.php` – Halaman beranda.
+- `home.css` – Pengaturan tampilan halaman beranda.
+- `tambahData.php` – Halaman pemesanan.
+- `laporan.php` – Halaman laporan transaksi.
+- `LICENSE` – Lisensi proyek.
+
+Catatan: Struktur di atas merupakan berkas utama yang diketahui. Berkas lainnya dapat dilihat langsung pada repository.
+
+## Lisensi
+Proyek Laundry Bersih K7 menggunakan **MIT License**. Pengguna diperbolehkan menggunakan, mempelajari, memodifikasi, dan mendistribusikan proyek sesuai ketentuan lisensi MIT.
+
+## Kontributor
+Proyek ini dikembangkan sebagai proyek pembelajaran dan terbuka untuk pengembangan lebih lanjut melalui kontribusi komunitas.
